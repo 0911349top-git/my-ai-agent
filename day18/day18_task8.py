@@ -17,4 +17,4 @@ def split_with_overlap(text, chunk_size, overlap):
 
     return chunks
 
-print("overlap = 2 :",split_with_overlap(text, 7, 10))
+print("overlap = 2 :",split_with_overlap(text, 10, 2))
