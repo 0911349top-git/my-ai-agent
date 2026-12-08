@@ -1,0 +1,6 @@
+{
+  "question": "Что такое API",
+  "answer": "API позволяет программам обмениваться данными.",
+  "model": "demo-model",
+  "tokens": 12
+}
