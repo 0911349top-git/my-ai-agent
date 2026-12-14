@@ -1,0 +1,12 @@
+import pandas as pd
+#import matplotlib.pyplot as plt
+import numpy as np
+
+df = pd.read_csv("students_missing.csv")
+
+df["Статус"] = np.where(df["Баллы"] >= 60, "Зачёт", "Незачёт")
+
+result = df.groupby(["Группа", "Статус"]).size().reset_index(name="Количество")
+print(result)
+
+
