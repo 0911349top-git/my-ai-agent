@@ -12,4 +12,5 @@ for file_path in files:
         "text": text
     })
 
+print(chunks[:2])
 print("Загружено:", len(chunks))
